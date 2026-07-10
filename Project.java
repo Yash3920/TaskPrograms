@@ -1,3 +1,4 @@
+package taskprogram;
 
 import java.util.Scanner;
 
